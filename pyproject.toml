@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loop-thrash-edit-detector"
+version = "0.1.0"
+description = "Detects coding-agent thrashing loops including A-B-A oscillating file hashes, repeated failing test runs, and zero-delta edits with escalation advice"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+loop-thrash-edit-detector = "loop_thrash_edit_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["loop_thrash_edit_detector*"]
